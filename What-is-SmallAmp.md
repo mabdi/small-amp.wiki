@@ -1,1 +1,1 @@
-TODO
+SmallAmp is an open-source test amplification tool in Pharo Smalltalk. SmallAmp transforms existing test methods to generate a set of new test methods that increase mutation coverage on selected class.
